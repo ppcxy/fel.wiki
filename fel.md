@@ -26,7 +26,8 @@ vars.put("bool", false);
 Map<String,Object> m = new HashMap<String, Object>(); 
 m.put("d", 5); m.put(null,"this is null"); 
 vars.put("m", m); 
-vars.put("s","hello world");```
+vars.put("s","hello world");
+```
     
 场景1：常量计算
 
@@ -76,7 +77,7 @@ vars.put("s","hello world");```
 
 以下为测试代码
 
-<code>
+```java
 package com.greenpineyu.fel;
 
 import java.util.HashMap; import java.util.Map;
@@ -207,4 +208,4 @@ private static long fel(String exp, FelContext ctx, int times) {
 }
 
 /** * java表达式 * */ interface JavaExp{ Object eval(); }
-</code>
+```
