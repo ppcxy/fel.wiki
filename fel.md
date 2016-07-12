@@ -17,16 +17,16 @@
 
 变量
     
-`Map<String, Object> vars = new HashMap<String, Object>(); 
-vars.put("i", 100); 
-vars.put("pi", 3.14d); 
-vars.put("d", -3.9); 
-vars.put("b", (byte) 4); 
-vars.put("bool", false); 
-Map<String,Object> m = new HashMap<String, Object>(); 
-m.put("d", 5); m.put(null,"this is null"); 
-vars.put("m", m); 
-vars.put("s","hello world");`
+`Map<String, Object> vars = new HashMap<String, Object>();` 
+`vars.put("i", 100);` 
+`vars.put("pi", 3.14d);` 
+`vars.put("d", -3.9);` 
+`vars.put("b", (byte) 4);` 
+`vars.put("bool", false);` 
+`Map<String,Object> m = new HashMap<String, Object>();` 
+`m.put("d", 5); m.put(null,"this is null");` 
+`vars.put("m", m);` 
+`vars.put("s","hello world");`
     
 场景1：常量计算
 
